@@ -6,31 +6,17 @@
 
 
 
-This project focuses on analyzing e-commerce
-
-sales data to understand business performance,
-
-customer purchasing behavior, product sales
-
-and profitability.
+This project focuses on analyzing e-commerce sales data to understand business performance,
+customer purchasing behavior, product sales and profitability.
 
 
 
-The dataset contains information about orders,
-
-customers, product categories, locations,
-
-payment methods, quantities, sales, discounts
-
-and profits.
+The dataset contains information about orders, customers, product categories, locations,
+payment methods, quantities, sales, discounts and profits.
 
 
 
-The main goal of this project is to convert raw
-
-sales data into useful business insights that
-
-can help businesses make better decisions.
+The main goal of this project is to convert raw sales data into useful business insights that can help businesses make better decisions.
 
 
 
@@ -39,8 +25,6 @@ can help businesses make better decisions.
 
 
 The dataset contains the following columns:
-
-
 
 \- Order ID
 
@@ -70,8 +54,6 @@ The dataset contains the following columns:
 
 \## 🎯 Project Objectives
 
-
-
 \- Analyze overall sales and profit performance.
 
 \- Identify the best-selling products.
@@ -93,8 +75,6 @@ The dataset contains the following columns:
 
 
 \## ❓ Business Problems Solved
-
-
 
 1\. Which products generate the highest sales?
 
@@ -118,8 +98,6 @@ The dataset contains the following columns:
 
 \# 🛠️ Tools \& Technologies
 
-
-
 \- Microsoft Excel – Data cleaning and analysis
 
 \- SQL – Data querying and business analysis
@@ -131,8 +109,6 @@ The dataset contains the following columns:
 
 
 \## 🔄 Project Workflow
-
-
 
 1\. Data Collection
 
@@ -150,8 +126,6 @@ The dataset contains the following columns:
 
 \# 📊 Key KPIs
 
-
-
 \- Total Sales
 
 \- Total Profit
@@ -165,8 +139,6 @@ The dataset contains the following columns:
 
 
 \# Business Recommendations
-
-
 
 \- Focus on products with high sales and profit.
 
@@ -184,15 +156,11 @@ The dataset contains the following columns:
 
 📁 Project Structure
 
-
-
 \- Dataset
 
 \- Excel
 
 \- SQL
-
-\- Python
 
 \- Dashboard
 
